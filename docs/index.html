@@ -72,6 +72,14 @@
   .links a{border:1px solid var(--line);background:var(--card);border-radius:999px;
     padding:8px 18px;color:var(--text);text-decoration:none;font-size:14px}
   .links a:hover{border-color:var(--accent);color:var(--accent2)}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:22px 0 6px}
+  .cta a{display:inline-block;padding:13px 30px;border-radius:999px;font-size:16px;font-weight:800;
+    text-decoration:none;transition:transform .15s,box-shadow .15s}
+  .cta a:hover{transform:translateY(-2px)}
+  .cta .follow{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#1a1206;
+    box-shadow:0 6px 24px rgba(245,185,66,.35)}
+  .cta .star{background:var(--card);color:var(--text);border:1.5px solid var(--accent)}
+  .cta .star:hover{color:var(--accent2)}
   @media (max-width:640px){ .wrap{padding:18px 10px 44px} tbody td,thead th{padding:10px 12px} }
 </style>
 </head>
@@ -120,9 +128,15 @@
     <a href="https://t.me/BazarKhodroRooz">✈️ کانال تلگرام</a>
   </div>
 
+  <div class="cta">
+    <a class="follow" href="https://github.com/Beig-Rules">دنبال کردن Beig-Rules در گیت‌هاب 👤</a>
+    <a class="star" href="https://github.com/Beig-Rules/iran-market-data">⭐ ستاره بدهید</a>
+  </div>
+
   <footer>
     قیمت‌ها «مرجع» و صرفاً برای اطلاع‌رسانی‌اند؛ پیش از هر معامله قیمت واقعی را بررسی کنید.<br>
-    داده: CC BY 4.0 · منتشرشده توسط <a href="https://t.me/BazarKhodroRooz" dir="ltr">@BazarKhodroRooz</a>
+    داده: CC BY 4.0 · منتشرشده توسط <a href="https://t.me/BazarKhodroRooz" dir="ltr">@BazarKhodroRooz</a><br>
+    <span dir="ltr">© 2026 <a href="https://github.com/Beig-Rules">Beig-Rules</a> — follow for more Persian/RTL and local-first tools ⭐</span>
   </footer>
 </div>
 
