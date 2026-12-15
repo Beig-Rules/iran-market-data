@@ -164,7 +164,7 @@ before any deal.
 
 - **Data** (`data/`): [Creative Commons Attribution 4.0 (CC BY 4.0)](LICENSE-DATA) —
   use it anywhere, even commercially, with attribution:
-  *"Iran Market Data — daily car reference prices by @BazarKhodroRooz, CC BY 4.0"*
+  *"Iran Market Data — daily car reference prices by [Beig-Rules](https://github.com/Beig-Rules) via @BazarKhodroRooz, CC BY 4.0"*
 - **Code** (`scripts/`, `docs/`): [MIT](LICENSE)
 
 ---
@@ -189,5 +189,15 @@ before any deal.
 قیمت واقعی را حتماً بررسی کنید.
 
 اگر این داده برایتان مفید بود، با یک ⭐ ستاره به دیده‌شدنش کمک کنید.
+
+</div>
+
+---
+
+© 2026 [Beig-Rules](https://github.com/Beig-Rules) — follow for more Persian/RTL and local-first tools ⭐
+
+<div dir="rtl" lang="fa">
+
+ساخته‌ی [Beig-Rules](https://github.com/Beig-Rules) — برای ابزارهای فارسی/راست‌به‌چپ و لوکال‌فرست بیشتر، دنبالم کنید ⭐
 
 </div>
