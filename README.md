@@ -129,10 +129,16 @@ The CSV files carry the same columns, one car per row. The formal contract is
 
 ## 🗓️ Update cadence
 
-A new file lands **every day** (Tehran time), matching the daily edition of
-[@BazarKhodroRooz](https://t.me/BazarKhodroRooz). `latest.json` / `latest.csv`
-always point at the newest day, so integrations never need to change URLs.
-History is kept forever — pick any date file to time-travel.
+A new file is published for each daily edition of
+[@BazarKhodroRooz](https://t.me/BazarKhodroRooz) (Tehran time). `latest.json` /
+`latest.csv` always point at the newest published day, so integrations never
+need to change URLs. History is kept forever — pick any date file to
+time-travel.
+
+> **Freshness check:** `latest` means "newest published", not necessarily
+> "today" — publication can lag. Always read the `date` field inside
+> `latest.json` (or the date file name) and compare it with the current
+> Tehran date before treating the prices as today's.
 
 | Date | Cars |
 |---|---|
